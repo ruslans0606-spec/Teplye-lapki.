@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8dfc7"/><stop offset="1" stop-color="#f4b7a7"/></linearGradient>
+ <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9a66f"/><stop offset="1" stop-color="#b96e4b"/></linearGradient>
+</defs>
+<rect width="900" height="620" rx="36" fill="url(#bg)"/>
+<circle cx="730" cy="120" r="62" fill="#fff4df" opacity=".8"/>
+<path d="M0 490 Q210 430 420 500 T900 470 V620 H0Z" fill="#d98f75" opacity=".55"/>
+<ellipse cx="450" cy="470" rx="190" ry="65" fill="#9e5d4d" opacity=".2"/>
+<path d="M300 270 L280 100 Q278 75 303 92 L420 190 Q450 180 480 190 L595 92 Q620 75 618 100 L600 275" fill="url(#fur)" stroke="#8e543f" stroke-width="12" stroke-linejoin="round"/>
+<ellipse cx="450" cy="330" rx="190" ry="180" fill="url(#fur)" stroke="#8e543f" stroke-width="12"/>
+<path d="M340 325 Q375 285 410 325" fill="none" stroke="#553d35" stroke-width="13" stroke-linecap="round"/>
+<path d="M490 325 Q525 285 560 325" fill="none" stroke="#553d35" stroke-width="13" stroke-linecap="round"/>
+<path d="M430 375 Q450 392 470 375 Q450 420 430 375" fill="#8f4f50"/>
+<path d="M450 415 Q420 450 390 420 M450 415 Q480 450 510 420" fill="none" stroke="#553d35" stroke-width="9" stroke-linecap="round"/>
+<path d="M265 380 L130 360 M270 410 L125 420 M635 380 L770 360 M630 410 L775 420" stroke="#fff2df" stroke-width="7" stroke-linecap="round"/>
+<path d="M360 510 Q450 555 540 510" fill="none" stroke="#fff2df" stroke-width="10" stroke-linecap="round"/>
+<text x="450" y="585" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" fill="#6e453b" font-weight="bold">ДОМ, ГДЕ ЖДУТ</text>
+</svg>

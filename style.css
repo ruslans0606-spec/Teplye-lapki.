@@ -1,0 +1,648 @@
+
+/* ==========================================
+   ОБЩИЕ СТИЛИ САЙТА «ТЁПЛЫЕ ЛАПКИ»
+   ========================================== */
+
+:root {
+    --ink: #46352f;
+    --muted: #806b62;
+    --accent: #b9674f;
+    --accent-dark: #854631;
+    --cream: #fffaf4;
+    --peach: #f7e5d8;
+    --line: #ead7ca;
+    --shadow: 0 12px 35px rgba(91, 55, 40, .09);
+}
+
+/* Универсальный селектор */
+* {
+    box-sizing: border-box;
+}
+
+/* Оформление всей страницы */
+body {
+    margin: 0;
+    color: var(--ink);
+    background-color: #f5eee8;
+    background-image: url("../images/cat-paw.svg");
+    background-repeat: repeat;
+    background-position: center top;
+    background-attachment: fixed;
+    background-size: 110px auto;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.65;
+}
+
+/* ==========================================
+   ССЫЛКИ И ИХ ПСЕВДОКЛАССЫ
+   ========================================== */
+
+a {
+    color: var(--accent-dark);
+    text-decoration: none;
+    transition: color .2s ease, background .2s ease,
+                transform .2s ease;
+}
+
+a:hover {
+    color: #c45f43;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #795b78;
+}
+
+a:active {
+    color: #e17b53;
+}
+
+/* ==========================================
+   ОСНОВНАЯ СТРУКТУРА САЙТА
+   ========================================== */
+
+.site-shell {
+    width: min(1180px, calc(100% - 32px));
+    margin: 28px auto;
+    background: var(--cream);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+/* Шапка */
+.site-header {
+    min-height: 125px;
+    padding: 24px 34px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: linear-gradient(110deg, #fff1e5, #f6d9c8);
+}
+
+/* Логотип и название */
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    color: var(--ink);
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.brand:visited {
+    color: var(--ink);
+}
+.brand:hover {
+    text-decoration: none;
+    color: var(--accent-dark);
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    border-radius: 18px;
+    background: white;
+    font-size: 30px;
+}
+
+.brand small {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.header-note {
+    color: var(--muted);
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+/* ==========================================
+   НАВИГАЦИОННОЕ МЕНЮ
+   ========================================== */
+
+.main-nav {
+    background: var(--accent);
+}
+
+.main-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin: 0;
+    padding: 10px 22px;
+    list-style: none;
+}
+
+.main-nav li {
+    margin: 0;
+}
+
+.main-nav a {
+    display: block;
+    padding: 10px 17px;
+    border-radius: 9px;
+    color: white;
+    font-weight: 700;
+}
+
+.main-nav a:visited {
+    color: white;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+    background: rgba(255,255,255,.2);
+    text-decoration: none;
+    outline: none;
+}
+
+/* ==========================================
+   КОЛОНКИ САЙТА
+   ========================================== */
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 190px minmax(0, 1fr) 190px;
+    gap: 25px;
+    padding: 30px;
+    align-items: start;
+}
+
+/* Боковые колонки */
+.sidebar {
+    padding: 18px;
+    background: #fff2e8;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+    color: var(--ink);
+    font-size: 18px;
+}
+
+.sidebar-left {
+    border-top: 5px solid #d99a78;
+}
+
+.sidebar-right {
+    border-top: 5px solid #b8a17e;
+}
+
+.side-image {
+    display: block;
+    width: 100%;
+    margin: 16px 0;
+    border-radius: 12px;
+}
+
+.text-link {
+    font-weight: 700;
+}
+
+/* ==========================================
+   ЦЕНТРАЛЬНАЯ ЧАСТЬ
+   ========================================== */
+
+.main-content {
+    min-width: 0;
+}
+
+/* Селектор идентификатора */
+#main {
+    scroll-margin-top: 24px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Заголовок первого уровня */
+h1 {
+    margin: 8px 0 12px;
+    padding: 12px 16px;
+    color: #5a3d32;
+    background-color: #fff0e5;
+    border-radius: 10px;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.15;
+}
+
+/* Заголовки второго уровня */
+h2 {
+    margin: 28px 0 10px;
+    color: #704a3c;
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+
+/* Обычный текст */
+p {
+    margin: 12px 0;
+}
+
+.lead {
+    color: var(--muted);
+    font-size: 18px;
+}
+
+/* ==========================================
+   ИЗОБРАЖЕНИЯ
+   ========================================== */
+
+.hero-image {
+    display: block;
+    width: 100%;
+    max-height: 330px;
+    margin: 22px 0;
+    object-fit: cover;
+    border: 6px solid white;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(70,53,47,.12);
+    opacity: .96;
+    transition: opacity .25s ease, transform .25s ease;
+}
+
+/* Эффект прозрачности */
+.hero-image:hover {
+    opacity: 1;
+    transform: scale(1.01);
+}
+
+/* ==========================================
+   СПИСКИ
+   ========================================== */
+
+.feature-list {
+    padding-left: 23px;
+    list-style-type: square;
+}
+
+.feature-list li {
+    padding: 4px 0;
+}
+
+.feature-list li::marker {
+    color: var(--accent);
+}
+
+.small-list {
+    padding-left: 18px;
+}
+
+.small-list li {
+    padding: 4px 0;
+}
+
+/* ==========================================
+   ТАБЛИЦЫ
+   ========================================== */
+
+table {
+    width: 100%;
+    margin: 15px 0 20px;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 11px 13px;
+    border: 1px solid var(--line);
+    text-align: left;
+}
+
+th {
+    background: #f3dfd1;
+    color: #604236;
+}
+
+tbody tr:nth-child(even) {
+    background: #fff7f0;
+}
+
+/* ==========================================
+   ССЫЛКИ В ТЕКСТЕ
+   ========================================== */
+
+.inline-link {
+    padding: 12px 15px;
+    background: #fff2e8;
+    border-radius: 10px;
+}
+
+.inline-link a {
+    font-weight: 700;
+}
+
+/* ==========================================
+   ФОРМЫ
+   ========================================== */
+
+.form-card {
+    margin-top: 25px;
+    padding: 22px;
+    background: #fff5ed;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+}
+
+.form-card h2 {
+    margin-top: 0;
+}
+
+.contact-form {
+    display: grid;
+    gap: 13px;
+}
+
+.contact-form label {
+    display: grid;
+    gap: 5px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #d9c2b4;
+    border-radius: 9px;
+    background: white;
+    color: var(--ink);
+    font: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: 3px solid rgba(185,103,79,.18);
+    border-color: var(--accent);
+}
+
+/* Кнопки */
+button,
+.button-link {
+    display: inline-block;
+    width: fit-content;
+    padding: 11px 18px;
+    border: 0;
+    border-radius: 9px;
+    background: var(--accent);
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover,
+.button-link:hover {
+    background: var(--accent-dark);
+    color: white;
+    text-decoration: none;
+    transform: translateY(-1px);
+}
+
+/* Сообщения формы */
+.form-status {
+    min-height: 24px;
+    margin: 0;
+    color: #39734a;
+    font-weight: 700;
+}
+
+.form-status.error {
+    color: #a33b32;
+}
+
+/* ==========================================
+   ЦИТАТА И ПОДВАЛ
+   ========================================== */
+
+.quote {
+    margin: 20px 0;
+    padding: 13px;
+    border-left: 3px solid #d99a78;
+    background: rgba(255,255,255,.65);
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px 30px;
+    background: #ead2c3;
+    color: #6d5146;
+    font-size: 13px;
+}
+
+.site-footer a {
+    font-weight: 700;
+}
+
+/* ==========================================
+   ГОРИЗОНТАЛЬНАЯ ЛИНИЯ
+   ========================================== */
+
+hr {
+    border: 0;
+    height: 2px;
+    background-color: #d99a78;
+    margin: 24px 0;
+}
+
+/* ==========================================
+   СЕЛЕКТОРЫ И КАСКАДИРОВАНИЕ
+   ========================================== */
+
+/* Контекстный селектор */
+.main-content .feature-list {
+    line-height: 1.8;
+}
+
+/* Дочерний селектор */
+.main-nav > ul {
+    justify-content: center;
+}
+
+/* Смежный селектор */
+h1 + .lead {
+    margin-top: 0;
+}
+
+/* Демонстрация каскадирования */
+p {
+    color: #66564f;
+}
+
+.main-content p {
+    color: #66564f;
+}
+
+/* ==========================================
+   АДАПТИВНОСТЬ
+   ========================================== */
+
+@media (max-width: 900px) {
+    .page-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .main-content {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    .sidebar {
+        min-width: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-shell {
+        width: 100%;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .site-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 22px;
+    }
+
+    .header-note {
+        margin: 0;
+    }
+
+    .page-layout {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .main-content {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .main-nav ul {
+        padding: 8px 12px;
+    }
+
+    .main-nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .site-footer {
+        padding: 18px 20px;
+    }
+}
+
+
+/* ==========================================
+   ИНТЕРАКТИВНЫЕ ЭЛЕМЕНТЫ JQUERY И JQUERY UI
+   ========================================== */
+
+.interactive-section {
+    margin: 28px 0;
+    padding: 22px;
+    background: #fff5ed;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+}
+
+.interactive-section h2 {
+    margin-top: 0;
+}
+
+/* Оформление аккордеона */
+
+#help-accordion {
+    margin-top: 18px;
+}
+
+#help-accordion .ui-accordion-header {
+    padding: 13px 16px;
+    background: #f3dfd1;
+    color: #604236;
+    border: 1px solid #ead7ca;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+#help-accordion .ui-accordion-header:hover {
+    background: #ead2c3;
+}
+
+#help-accordion .ui-accordion-content {
+    padding: 15px;
+    background: #fffaf4;
+    color: var(--ink);
+    border: 1px solid var(--line);
+    line-height: 1.65;
+}
+
+/* Поле выбора даты */
+
+.date-input {
+    max-width: 260px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.date-status {
+    margin-top: 12px;
+    color: var(--muted);
+    font-weight: 700;
+}
+
+.date-status.date-selected {
+    color: #39734a;
+}
+
+.small-note {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* Дополнительный эффект изображения */
+
+.hero-image.image-active {
+    opacity: 1;
+    transform: scale(1.01);
+}
+
+/* Оформление календаря jQuery UI */
+
+#ui-datepicker-div {
+    z-index: 1000 !important;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.ui-datepicker {
+    border-radius: 10px;
+}
+
